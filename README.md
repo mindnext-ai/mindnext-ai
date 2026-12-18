@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0071E3&center=true&vCenter=true&width=640&lines=MindNext+%E4%BD%9C%E8%80%85;AI+%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91;HarmonyOS+%E5%8E%9F%E7%94%9F%E5%BC%80%E5%8F%91;Go+%E5%90%8E%E7%AB%AF;Open+What%27s+Next." alt="typing">
 </p>
 
-计算机科学与技术专业大一学生，MindNext 的作者。这个主页不按简历排，按产品排：做完的、正在做的、下一步要做的。
-
 ---
 
 ### 已发布
