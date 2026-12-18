@@ -27,10 +27,18 @@
 ### 贡献图
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/tetris-contribution-graph.svg" alt="俄罗斯方块贡献图" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/tetris-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/tetris-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/tetris-contribution-graph.svg" alt="俄罗斯方块贡献图" width="100%">
+  </picture>
 </p>
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+    <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D 贡献图" width="100%">
+  </picture>
 </p>
 
 ### 已发布
