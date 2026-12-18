@@ -8,15 +8,6 @@
 
 ---
 
-### 贡献图
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/tetris-contribution-graph.svg" alt="俄罗斯方块贡献图" width="100%">
-</p>
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
-</p>
-
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=mindnext-ai&show_icons=true&hide_border=true&title_color=0071E3&icon_color=0071E3&text_color=57606A&bg_color=00000000" alt="GitHub Stats">
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mindnext-ai&layout=compact&hide_border=true&title_color=0071E3&text_color=57606A&bg_color=00000000" alt="常用语言">
@@ -31,7 +22,16 @@
   <img src="https://skillicons.dev/icons?i=go,ts,python,vue,react,mysql,docker,linux,git&theme=dark" alt="skills">
 </p>
 
-做东西的规矩：用现成的，不近似重做。界面按苹果与华为的设计规范打磨，功能以真机实测为准。
+---
+
+### 贡献图
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/tetris-contribution-graph.svg" alt="俄罗斯方块贡献图" width="100%">
+</p>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
+</p>
 
 ### 已发布
 
