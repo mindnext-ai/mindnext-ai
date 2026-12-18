@@ -47,20 +47,18 @@
 
 ### 贡献图
 
+<!-- 吃豆人与 3D 贡献图：workflow 跑完后取消下面两段注释
 <p align="center">
   <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/pacman-contribution-graph.svg" alt="Pac-Man 贡献图" width="100%">
 </p>
-
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mindnext-ai&color=0071E3&line=0071E3&point=FFC53D&area=true&hide_border=true&bg_color=00000000" alt="活动图" width="100%">
-</p>
+-->
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=mindnext-ai&show_icons=true&hide_border=true&title_color=0071E3&icon_color=0071E3&text_color=57606A&bg_color=00000000" alt="GitHub Stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mindnext-ai&layout=compact&hide_border=true&title_color=0071E3&text_color=57606A&bg_color=00000000" alt="常用语言">
   <img height="160" src="https://streak-stats.demolab.com?user=mindnext-ai&hide_border=true&ring=0071E3&fire=0071E3&currStreakLabel=0071E3&sideLabels=57606A&dates=57606A&background=00000000" alt="连续贡献">
 </p>
 
