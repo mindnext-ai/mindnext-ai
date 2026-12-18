@@ -47,14 +47,12 @@
 
 ### 贡献图
 
-<!-- 吃豆人与 3D 贡献图：workflow 跑完后取消下面两段注释
 <p align="center">
   <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/pacman-contribution-graph.svg" alt="Pac-Man 贡献图" width="100%">
 </p>
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
 </p>
--->
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=mindnext-ai&show_icons=true&hide_border=true&title_color=0071E3&icon_color=0071E3&text_color=57606A&bg_color=00000000" alt="GitHub Stats">
