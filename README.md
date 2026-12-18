@@ -8,6 +8,31 @@
 
 ---
 
+### 贡献图
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/pacman-contribution-graph.svg" alt="Pac-Man 贡献图" width="100%">
+</p>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
+</p>
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mindnext-ai&show_icons=true&hide_border=true&title_color=0071E3&icon_color=0071E3&text_color=57606A&bg_color=00000000" alt="GitHub Stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mindnext-ai&layout=compact&hide_border=true&title_color=0071E3&text_color=57606A&bg_color=00000000" alt="常用语言">
+  <img height="160" src="https://streak-stats.demolab.com?user=mindnext-ai&hide_border=true&ring=0071E3&fire=0071E3&currStreakLabel=0071E3&sideLabels=57606A&dates=57606A&background=00000000" alt="连续贡献">
+</p>
+
+---
+
+### 工具箱
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,ts,python,vue,react,mysql,docker,linux,git&theme=dark" alt="skills">
+</p>
+
+做东西的规矩：用现成的，不近似重做。界面按苹果与华为的设计规范打磨，功能以真机实测为准。
+
 ### 已发布
 
 四个站都在跑，点进去就是成品。
@@ -34,31 +59,6 @@
 - MindNext 自研 AI 平台接替现行平台，代码完全自有
 - 空间重建实拍一圈出模，查看器朝向收尾
 - Flipper-lite 持续扫描与 BLE 广播装机复验
-
-### 工具箱
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,python,vue,react,mysql,docker,linux,git&theme=dark" alt="skills">
-</p>
-
-做东西的规矩：用现成的，不近似重做。界面按苹果与华为的设计规范打磨，功能以真机实测为准。
-
----
-
-### 贡献图
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/pacman-contribution-graph.svg" alt="Pac-Man 贡献图" width="100%">
-</p>
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
-</p>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mindnext-ai&show_icons=true&hide_border=true&title_color=0071E3&icon_color=0071E3&text_color=57606A&bg_color=00000000" alt="GitHub Stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mindnext-ai&layout=compact&hide_border=true&title_color=0071E3&text_color=57606A&bg_color=00000000" alt="常用语言">
-  <img height="160" src="https://streak-stats.demolab.com?user=mindnext-ai&hide_border=true&ring=0071E3&fire=0071E3&currStreakLabel=0071E3&sideLabels=57606A&dates=57606A&background=00000000" alt="连续贡献">
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0071E3,55:0A4D8C,100:0A0A0C&height=110&section=footer" alt="" width="100%">
