@@ -11,7 +11,7 @@
 ### 贡献图
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/pacman-contribution-graph.svg" alt="Pac-Man 贡献图" width="100%">
+  <img src="https://raw.githubusercontent.com/mindnext-ai/mindnext-ai/output/tetris-contribution-graph.svg" alt="俄罗斯方块贡献图" width="100%">
 </p>
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D 贡献图" width="100%">
