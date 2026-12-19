@@ -69,5 +69,9 @@
 - Flipper-lite 持续扫描与 BLE 广播装机复验
 
 <p align="center">
+  <img src="assets/lions-running.gif" alt="两只小狮子" width="100%">
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0071E3,55:0A4D8C,100:0A0A0C&height=110&section=footer" alt="" width="100%">
 </p>
