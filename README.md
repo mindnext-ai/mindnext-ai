@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/lion-dance.jpg" alt="醒狮" width="100%">
+  <img src="assets/lion-dance-banner.jpg" alt="醒狮" width="100%">
 </p>
 
 <p align="left">
