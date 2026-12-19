@@ -69,7 +69,7 @@
 - Flipper-lite 持续扫描与 BLE 广播装机复验
 
 <p align="center">
-  <img src="assets/lions-pixel-v2.svg" alt="两只小狮子" width="100%">
+  <img src="assets/lions-alive.gif" alt="两只小狮子" width="100%">
 </p>
 
 <p align="center">
