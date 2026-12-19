@@ -41,6 +41,15 @@
   </picture>
 </p>
 
+### 和我一起做东西的 Muse
+
+<p align="center">
+  <img src="assets/muse-idle.gif" alt="Muse 待机" width="110">
+  <img src="assets/muse-working.gif" alt="Muse 工作中" width="110">
+  <img src="assets/muse-making.gif" alt="Muse 做东西" width="110">
+  <img src="assets/muse-levelup.gif" alt="Muse 升级庆祝" width="110">
+</p>
+
 ### 已发布
 
 四个站都在跑，点进去就是成品。
