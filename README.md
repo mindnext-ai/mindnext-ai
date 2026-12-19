@@ -2,10 +2,6 @@
   <img src="assets/lion-dance.jpg" alt="醒狮" width="100%">
 </p>
 
-<h1 align="center">LittleTech</h1>
-
-<p align="center">下一步，由你开启。</p>
-
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0071E3&center=false&vCenter=true&width=640&lines=MindNext;AI+%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91;HarmonyOS+%E5%8E%9F%E7%94%9F%E5%BC%80%E5%8F%91;Go+%E5%90%8E%E7%AB%AF;Open+What%27s+Next." alt="typing">
 </p>
