@@ -69,7 +69,9 @@
 
 **[civic-service-agent](https://github.com/mindnext-ai/civic-service-agent)** — 智政云枢，基层智慧政务平台华为全栈迁移版。
 
-**[forza-horizon-vision-autopilot](https://github.com/mindnext-ai/forza-horizon-vision-autopilot)** — 极限竞速地平线视觉自动驾驶。
+**[forza-horizon-vision-autopilot](https://github.com/mindnext-ai/forza-horizon-vision-autopilot)** — 极限竞速地平线纯视觉自动驾驶。只凭单目前视画面闭环感知与控制，模型迭代至 v5。
+
+**[Code-JEPA](https://github.com/mindnext-ai/Code-JEPA)** — 在单张 RTX 4060 上做 JEPA 式自监督表征与代码补丁写前门禁的实证研究，零泄漏协议下记录正负结果。
 
 ### 下一步
 
