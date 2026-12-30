@@ -83,3 +83,6 @@
   <img src="assets/lions-wide.gif" alt="两只小狮子" width="100%">
 </p>
 
+---
+
+本仓库仅供学习研究，未经作者许可不得复制、商用或用于参赛。
